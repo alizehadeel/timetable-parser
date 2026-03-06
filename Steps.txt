@@ -1,0 +1,34 @@
+Componenets for reusable UI logic
+Pages for website Pages
+Utils for logic
+All inside src folder
+
+React starts with index.html(name is sensitive), that contains an empty div, react injects everything into that empty div
+Next comes index.js or main.jsx, its finds the root div, runs CreateRoot(), this gives access to react to control the div
+At the end of index.js, you render <app> that comes from app.jsx, this will display the app.jsx UI in div
+
+You have two main types of things:
+Components → small reusable UI pieces
+Pages → full screens made by combining components
+Then App.jsx ties the pages together using routing.
+
+Folder Structure:
+LAB2
+└── timetable-parser
+    ├── node_modules
+    ├── public
+    ├── src
+    │   ├── assets
+    │   ├── components
+    │   │   └── timetableUpload.jsx
+    │   ├── pages
+    │   │   └── Home.jsx
+    │   ├── utils
+    │   │   └── parser.js
+    │   ├── App.jsx
+    │   └── main.jsx
+    ├── .gitignore
+    ├── eslint.config.js
+    ├── Index.html
+    ├── package-lock.json
+    └── package.json

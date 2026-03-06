@@ -23,3 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 .env
+eslint.config.js
+package.json
+vite.config.js
+vite.svg 
+src/assets/react.svg 

@@ -1,11 +1,11 @@
-import Navbar from "./components/navbar";
+// App.jsx
+import Home from "./pages/Home.jsx";
 
 function App() {
   return (
-    <>
-      <Navbar />
-      <h1>Home Page</h1>
-    </>
+    <div>
+      <Home />
+    </div>
   );
 }
 
